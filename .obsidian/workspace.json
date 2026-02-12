@@ -1,0 +1,240 @@
+{
+  "main": {
+    "id": "9ba3b16a65a7510d",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a25cc3da24cea8b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2469413787a322e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "System Design/Scale to Zero to Million of users.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scale to Zero to Million of users"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "44209a7e4a53161d",
+    "type": "split",
+    "children": [
+      {
+        "id": "51a22a12b10a2f3e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "90bb48d479f3d06b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5d67d84e4b174f4e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e9929e2f7300bbde",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 298.5
+  },
+  "right": {
+    "id": "b5f24eb7441ae058",
+    "type": "split",
+    "children": [
+      {
+        "id": "075e61fc3d719b9f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "466638d7bb955afe",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Python For Finance.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Python For Finance"
+            }
+          },
+          {
+            "id": "ed27a663e5604afb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Python For Finance.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Python For Finance"
+            }
+          },
+          {
+            "id": "6519593d1676457d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c731cde53fe883a5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "3a957f8d439375ce",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Python For Finance.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Python For Finance"
+            }
+          },
+          {
+            "id": "723ea5f472f182bd",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "omnisearch:Omnisearch": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "2469413787a322e3",
+  "lastOpenFiles": [
+    "Untitled.base",
+    "System Design/Scale to Zero to Million of users.md",
+    "System Design/attachments/Pasted image 20260212205018.png",
+    "System Design/attachments/Pasted image 20260212225418.png",
+    "System Design/attachments/Pasted image 20260212225118.png",
+    "System Design/attachments/Pasted image 20260212222922.png",
+    "System Design/attachments/Pasted image 20260212204520.png",
+    "System Design/attachments",
+    "Books/System Design Interview An Insider’s Guide by Alex Xu (z-lib.org).pdf",
+    "System Design/Class Relationship.md",
+    "Python For Finance.md",
+    "Financial Mathematics (MIT).md",
+    "Database Internals (my POV).md",
+    "attachments",
+    "Books/Yves-Hilpisch-Python-for-Finance_-Mastering-Data-Driven-Finance-Book-OReilly-2018.pdf",
+    "attachments/Pasted image 20260209151749.png",
+    "attachments/Pasted image 20260209151538.png",
+    "attachments/Pasted image 20260209151517.png",
+    "attachments/Pasted image 20260209151444.png",
+    "attachments/Pasted image 20260209151025.png",
+    "System Design/OOPs Fundamentals.md",
+    "Untitled.md",
+    "System Design",
+    "Books/Database Internals.pdf",
+    "Books/Cracking_the_Coding_Interview_189_Programming_Questions_and_Solutions.pdf",
+    "Daily Entry.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/RECORD2a_10h85.tmp",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/REQUESTED",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/LICENSE.md",
+    "Code/env/lib/python3.12/site-packages/numpy/random/LICENSE.md",
+    "Welcome.md"
+  ]
+}
