@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4a25cc3da24cea8b",
+        "id": "bb8be1b63d184e61",
         "type": "tabs",
         "children": [
           {
-            "id": "2469413787a322e3",
+            "id": "c6aa40941a725ead",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "System Design/Scale to Zero to Million of users.md",
+                "file": "gRPC.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Scale to Zero to Million of users"
+              "title": "gRPC"
             }
           }
         ]
@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.5
+    "width": 298.5,
+    "collapsed": true
   },
   "right": {
     "id": "b5f24eb7441ae058",
@@ -180,7 +181,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -195,36 +197,37 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2469413787a322e3",
+  "active": "c6aa40941a725ead",
   "lastOpenFiles": [
-    "Untitled.base",
+    "protocol_buffers/addressbook.pb.h",
+    "protocol_buffers/addressbook.pb.cc",
+    "protocol_buffers/addressbook",
+    "protocol_buffers/go.sum",
+    "protocol_buffers/github.com/aryan-errs/proto-buffer/addressbook.pb.go",
+    "protocol_buffers/github.com/aryan-errs/proto-buffer",
+    "protocol_buffers/github.com/aryan-errs",
+    "protocol_buffers/github.com",
+    "protocol_buffers/addressbook.proto",
+    "protocol_buffers/main.go",
+    "protocol_buffers/go.mod",
+    "attachments/Pasted image 20260225154405.png",
+    "gRPC.md",
     "System Design/Scale to Zero to Million of users.md",
-    "System Design/attachments/Pasted image 20260212205018.png",
-    "System Design/attachments/Pasted image 20260212225418.png",
-    "System Design/attachments/Pasted image 20260212225118.png",
-    "System Design/attachments/Pasted image 20260212222922.png",
-    "System Design/attachments/Pasted image 20260212204520.png",
-    "System Design/attachments",
-    "Books/System Design Interview An Insider’s Guide by Alex Xu (z-lib.org).pdf",
+    "System Design/attachments/Pasted image 20260224151656.png",
+    "System Design/attachments/Pasted image 20260224151637.png",
+    "System Design/attachments/Pasted image 20260224151626.png",
+    "System Design/attachments/Pasted image 20260224151432.png",
+    "System Design/attachments/Pasted image 20260224150908.png",
+    "System Design/attachments/Pasted image 20260224144834.png",
+    "System Design/attachments/Pasted image 20260218030320.png",
+    "System Design/attachments/Pasted image 20260218025943.png",
+    "System Design/attachments/Pasted image 20260218025754.png",
+    "Database Internals (my POV).md",
     "System Design/Class Relationship.md",
     "Python For Finance.md",
     "Financial Mathematics (MIT).md",
-    "Database Internals (my POV).md",
-    "attachments",
-    "Books/Yves-Hilpisch-Python-for-Finance_-Mastering-Data-Driven-Finance-Book-OReilly-2018.pdf",
-    "attachments/Pasted image 20260209151749.png",
-    "attachments/Pasted image 20260209151538.png",
-    "attachments/Pasted image 20260209151517.png",
-    "attachments/Pasted image 20260209151444.png",
-    "attachments/Pasted image 20260209151025.png",
     "System Design/OOPs Fundamentals.md",
-    "Untitled.md",
-    "System Design",
-    "Books/Database Internals.pdf",
-    "Books/Cracking_the_Coding_Interview_189_Programming_Questions_and_Solutions.pdf",
     "Daily Entry.md",
-    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/RECORD2a_10h85.tmp",
-    "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/REQUESTED",
     "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
     "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
     "Code/env/lib/python3.12/site-packages/numpy-2.4.2.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",

@@ -44,4 +44,5 @@
 ![[Pasted image 20260209151749.png]]
 ### Realization (Implementation)
 - Realization is an "implementation" relationship where a class fulfills a contract defined by an interface
+-  A class implementing an interface must implement all the methods defined in the interface![[Pasted image 20260216124059.png]]
 - 
